@@ -1,1172 +1,533 @@
 <!DOCTYPE html>
-
 <html lang="en">
 <head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Thomas Meerschwam | Product Marketing · Enterprise Software &amp; AI</title>
-<meta content="Product marketing and GTM for complex enterprise software and AI. Thomas Meerschwam brings product launch experience at Braze and ASAPP, commercial experience at Artsy, and hands-on technical fluency." name="description"/>
-<meta content="Thomas Meerschwam | Product Marketing · Enterprise Software &amp; AI" property="og:title"/>
-<meta content="Product launches across 11 markets at Braze, enterprise AI and messaging experience at ASAPP, commercial operations at Artsy, and hands-on AI projects. Explore my work in product marketing, go-to-market strategy, and technical storytelling." property="og:description"/>
-<meta content="website" property="og:type"/>
-<meta content="https://thomasmeerschwam.com" property="og:url"/><meta content="Thomas Meerschwam portrait" property="og:image:alt"/><meta content="https://thomasmeerschwam.com/assets/headshot.jpg" property="og:image"/>
-<meta content="summary" name="twitter:card"/>
-<meta content="@TMeerschwam" name="twitter:site"/>
-<meta content="Thomas Meerschwam | Product Marketing · Enterprise Software &amp; AI" name="twitter:title"/>
-<meta content="Product launches across 11 markets at Braze, enterprise AI and messaging experience at ASAPP, commercial operations at Artsy, and hands-on AI projects. Explore my work in product marketing, go-to-market strategy, and technical storytelling." name="twitter:description"/><meta content="https://thomasmeerschwam.com/assets/headshot.jpg" name="twitter:image"/><meta content="Thomas Meerschwam portrait" name="twitter:image:alt"/>
-<link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&amp;family=DM+Sans:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thomas Meerschwam | Growth &amp; Product Marketing</title>
+<meta name="description" content="Thomas Meerschwam works on how products find the people they're for: growth, product marketing and go-to-market. Previously Braze, ASAPP, Artsy and Sotheby's. New York.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://thomasmeerschwam.com/">
+<meta property="og:title" content="Thomas Meerschwam | Growth &amp; Product Marketing">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://thomasmeerschwam.com/">
+<meta property="og:description" content="Growth, product marketing and go-to-market. Previously Braze, ASAPP, Artsy and Sotheby's. New York.">
+<meta property="og:image" content="https://thomasmeerschwam.com/assets/headshot.jpg">
+<meta property="og:image:alt" content="Portrait of Thomas Meerschwam">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:site" content="@TMeerschwam">
+<meta name="twitter:title" content="Thomas Meerschwam | Growth &amp; Product Marketing">
+<meta name="twitter:description" content="Selected work in growth, positioning, launches and customer adoption. New York.">
+<meta name="twitter:image" content="https://thomasmeerschwam.com/assets/headshot.jpg">
+<meta name="twitter:image:alt" content="Portrait of Thomas Meerschwam">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Caveat:wght@500&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
 <style>
-    :root {
-      --ink: #1a1a18;
-      --ink-soft: #4a4a46;
-      --ink-faint: #8a8a84;
-      --paper: #faf9f6;
-      --paper-warm: #f2f0eb;
-      --white: #ffffff;
-      --rule: #e0ddd6;
-      --accent: #c8460a;
-      --accent-soft: rgba(200, 70, 10, 0.08);
-      --green: #2d7d4f;
-      --green-soft: rgba(45, 125, 79, 0.08);
-      --max-width: 1120px;
-    }
-
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; }
-
-    body {
-      background: var(--paper);
-      color: var(--ink);
-      font-family: 'DM Sans', sans-serif;
-      font-size: 16px;
-      font-weight: 300;
-      line-height: 1.7;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    a { color: inherit; }
-    img { max-width: 100%; }
-
-    nav {
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding: 18px 60px;
-      background: rgba(250, 249, 246, 0.94);
-      backdrop-filter: blur(12px);
-      border-bottom: 1px solid var(--rule);
-    }
-
-    .nav-name {
-      font-family: 'Playfair Display', serif;
-      font-size: 1rem;
-      text-decoration: none;
-    }
-
-    .nav-links {
-      display: flex;
-      gap: 28px;
-      list-style: none;
-    }
-
-    .nav-links a {
-      font-size: 0.72rem;
-      font-weight: 500;
-      letter-spacing: 0.09em;
-      text-transform: uppercase;
-      text-decoration: none;
-      color: var(--ink-soft);
-      transition: color 0.2s;
-    }
-
-    .nav-links a:hover { color: var(--accent); }
-
-    section {
-      max-width: var(--max-width);
-      margin: 0 auto;
-      padding: 84px 60px;
-      border-top: 1px solid var(--rule);
-    }
-
-    .section-label {
-      margin-bottom: 22px;
-      color: var(--accent);
-      font-size: 0.7rem;
-      font-weight: 600;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-    }
-
-    .section-heading {
-      max-width: 760px;
-      margin-bottom: 24px;
-      font-family: 'Playfair Display', serif;
-      font-size: clamp(1.8rem, 3vw, 2.6rem);
-      font-weight: 400;
-      line-height: 1.25;
-    }
-
-    .section-intro {
-      max-width: 700px;
-      color: var(--ink-soft);
-      font-size: 1rem;
-      line-height: 1.8;
-    }
-
-    .btn {
-      display: inline-block;
-      padding: 9px 16px;
-      border-radius: 2px;
-      font-size: 0.7rem;
-      font-weight: 600;
-      letter-spacing: 0.08em;
-      text-decoration: none;
-      text-transform: uppercase;
-      transition: all 0.2s;
-    }
-
-    .btn-primary {
-      background: var(--ink);
-      color: var(--paper);
-    }
-
-    .btn-primary:hover { background: var(--accent); }
-
-    .btn-secondary {
-      border: 1px solid var(--rule);
-      color: var(--ink-soft);
-    }
-
-    .btn-secondary:hover {
-      border-color: var(--accent);
-      color: var(--accent);
-    }
-
-    .hero {
-      display: grid;
-      grid-template-columns: minmax(0, 1fr) 300px;
-      gap: 88px;
-      align-items: center;
-      max-width: var(--max-width);
-      margin: 0 auto;
-      padding: 110px 60px 88px;
-    }
-
-    .hero-kicker {
-      margin-bottom: 18px;
-      color: var(--accent);
-      font-size: 0.72rem;
-      font-weight: 600;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-    }
-
-    .hero h1 {
-      max-width: 730px;
-      margin-bottom: 24px;
-      font-family: 'Playfair Display', serif;
-      font-size: clamp(2.3rem, 5vw, 4rem);
-      font-weight: 400;
-      line-height: 1.08;
-    }
-
-    .hero h1 em {
-      color: var(--accent);
-      font-weight: 400;
-    }
-
-    .hero-summary {
-      max-width: 650px;
-      margin-bottom: 18px;
-      color: var(--ink-soft);
-      font-size: 1.04rem;
-      line-height: 1.8;
-    }
-
-    .hero-ownership {
-      max-width: 640px;
-      margin-bottom: 18px;
-      padding-left: 16px;
-      border-left: 2px solid var(--accent);
-      color: var(--ink);
-      font-size: 0.94rem;
-      line-height: 1.65;
-    }
-
-    .hero-background {
-      max-width: 650px;
-      margin-bottom: 30px;
-      color: var(--ink-faint);
-      font-size: 0.83rem;
-      line-height: 1.65;
-    }
-
-    .hero-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-    }
-
-    .hero-photo {
-      width: 300px;
-      aspect-ratio: 4 / 5;
-      object-fit: cover;
-      object-position: center 38%;
-      display: block;
-      border: 1px solid var(--rule);
-      border-radius: 4px;
-      background: var(--paper-warm);
-    }
-
-    /* Launches */
-
-    .launch-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 24px;
-      margin-top: 44px;
-    }
-
-    .launch-case {
-      display: flex;
-      flex-direction: column;
-      padding: 34px;
-      border: 1px solid var(--rule);
-      border-radius: 5px;
-      background: var(--white);
-    }
-
-    .launch-case h3 {
-      margin-bottom: 22px;
-      font-family: 'Playfair Display', serif;
-      font-size: clamp(1.3rem, 2.2vw, 1.55rem);
-      font-weight: 600;
-      line-height: 1.3;
-    }
-
-    .launch-stats {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 32px;
-      padding: 16px 0;
-      margin-bottom: 24px;
-      border-top: 1px solid var(--rule);
-      border-bottom: 1px solid var(--rule);
-    }
-
-    .launch-stat-num {
-      display: block;
-      color: var(--accent);
-      font-family: 'Playfair Display', serif;
-      font-size: 1.9rem;
-      line-height: 1.1;
-    }
-
-    .launch-stat-label {
-      display: block;
-      max-width: 170px;
-      margin-top: 4px;
-      color: var(--ink-faint);
-      font-size: 0.72rem;
-      line-height: 1.45;
-    }
-
-    .launch-block + .launch-block { margin-top: 18px; }
-
-    .launch-block-label {
-      margin-bottom: 6px;
-      color: var(--accent);
-      font-size: 0.65rem;
-      font-weight: 600;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-    }
-
-    .launch-block p {
-      color: var(--ink-soft);
-      font-size: 0.86rem;
-      line-height: 1.7;
-    }
-
-    .launch-block p + p { margin-top: 10px; }
-
-    .launch-note {
-      margin-top: 8px;
-      color: var(--ink-faint);
-      font-size: 0.74rem;
-      line-height: 1.55;
-    }
-
-    /* About */
-
-    .about-grid {
-      display: grid;
-      grid-template-columns: 1.25fr 0.75fr;
-      gap: 90px;
-      align-items: start;
-    }
-
-    .about-copy p {
-      max-width: 690px;
-      color: var(--ink-soft);
-      font-size: 1rem;
-      line-height: 1.85;
-    }
-
-    .about-copy p + p { margin-top: 20px; }
-
-    .about-facts { border-top: 1px solid var(--rule); }
-
-    .about-fact {
-      padding: 15px 0;
-      border-bottom: 1px solid var(--rule);
-    }
-
-    .about-fact-label {
-      display: block;
-      margin-bottom: 3px;
-      color: var(--ink-faint);
-      font-size: 0.65rem;
-      font-weight: 600;
-      letter-spacing: 0.09em;
-      text-transform: uppercase;
-    }
-
-    .about-fact-value {
-      color: var(--ink-soft);
-      font-size: 0.87rem;
-    }
-
-    /* Product and market approach */
-
-
-    /* AI work */
-
-    .project-category { margin-top: 68px; }
-    .project-category:first-of-type { margin-top: 52px; }
-
-    .category-header {
-      display: flex;
-      justify-content: space-between;
-      gap: 30px;
-      align-items: baseline;
-      padding-bottom: 16px;
-      margin-bottom: 26px;
-      border-bottom: 1px solid var(--rule);
-    }
-
-    .category-title {
-      font-family: 'Playfair Display', serif;
-      font-size: 1.45rem;
-      font-weight: 400;
-    }
-
-    .category-note {
-      color: var(--ink-faint);
-      font-size: 0.78rem;
-    }
-
-    .featured-project {
-      padding: 40px;
-      border: 1px solid var(--rule);
-      border-radius: 5px;
-      background: var(--white);
-    }
-
-    .project-meta {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-bottom: 16px;
-    }
-
-    .tag {
-      display: inline-block;
-      padding: 4px 8px;
-      border-radius: 2px;
-      background: var(--paper-warm);
-      color: var(--ink-faint);
-      font-size: 0.62rem;
-      font-weight: 600;
-      letter-spacing: 0.07em;
-      text-transform: uppercase;
-    }
-
-    .tag-accent {
-      background: var(--accent-soft);
-      color: var(--accent);
-    }
-
-    .featured-project h3 {
-      margin-bottom: 12px;
-      font-family: 'Playfair Display', serif;
-      font-size: clamp(1.6rem, 2.7vw, 2.15rem);
-      font-weight: 600;
-      line-height: 1.25;
-    }
-
-    .project-lede {
-      max-width: 820px;
-      margin-bottom: 16px;
-      color: var(--ink-soft);
-      font-size: 1rem;
-      line-height: 1.8;
-    }
-
-    .simulation-note {
-      max-width: 850px;
-      margin-bottom: 28px;
-      padding: 14px 16px;
-      border: 1px solid var(--rule);
-      border-radius: 3px;
-      background: var(--paper-warm);
-      color: var(--ink-soft);
-      font-size: 0.82rem;
-      line-height: 1.6;
-    }
-
-    .simulation-note strong { color: var(--ink); }
-
-    .project-summary-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 0;
-      margin: 32px 0;
-      border-top: 1px solid var(--rule);
-      border-bottom: 1px solid var(--rule);
-    }
-
-    .project-summary-item {
-      padding: 22px 24px 22px 0;
-    }
-
-    .project-summary-item + .project-summary-item {
-      padding-left: 24px;
-      border-left: 1px solid var(--rule);
-    }
-
-    .project-summary-label {
-      margin-bottom: 7px;
-      color: var(--accent);
-      font-size: 0.65rem;
-      font-weight: 600;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-    }
-
-    .project-summary-item p {
-      color: var(--ink-soft);
-      font-size: 0.86rem;
-      line-height: 1.65;
-    }
-
-    .business-case {
-      margin: 28px 0;
-      padding: 20px 22px;
-      border-left: 3px solid var(--green);
-      background: var(--green-soft);
-    }
-
-    .business-case-title {
-      margin-bottom: 6px;
-      color: var(--green);
-      font-size: 0.65rem;
-      font-weight: 600;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-    }
-
-    .business-case-question {
-      margin-bottom: 8px;
-      font-family: 'Playfair Display', serif;
-      font-size: 1.05rem;
-      font-weight: 600;
-      color: var(--ink);
-    }
-
-    .business-case p {
-      max-width: 850px;
-      color: var(--ink-soft);
-      font-size: 0.84rem;
-      line-height: 1.65;
-    }
-
-    .business-case strong { color: var(--ink); }
-
-    .project-thesis {
-      max-width: 820px;
-      margin: 26px 0 12px;
-      padding-left: 18px;
-      border-left: 2px solid var(--accent);
-      color: var(--ink);
-      font-family: 'Playfair Display', serif;
-      font-size: 1.08rem;
-      font-style: italic;
-      line-height: 1.6;
-    }
-
-    .project-thesis-explain {
-      max-width: 800px;
-      margin-bottom: 26px;
-      color: var(--ink-soft);
-      font-size: 0.88rem;
-      line-height: 1.7;
-    }
-
-    .project-signals {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 7px;
-      margin-bottom: 26px;
-    }
-
-    .signal {
-      padding: 5px 9px;
-      border: 1px solid var(--rule);
-      border-radius: 2px;
-      color: var(--ink-soft);
-      background: var(--paper);
-      font-size: 0.67rem;
-      font-weight: 500;
-    }
-
-    .project-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-bottom: 10px;
-    }
-
-    .demo-hosting-note {
-      margin-bottom: 38px;
-      color: var(--ink-faint);
-      font-size: 0.72rem;
-      line-height: 1.55;
-    }
-
-    .screenshot-primary,
-    .screenshot-secondary figure {
-      margin: 0;
-    }
-
-    .screenshot-primary img,
-    .screenshot-secondary img {
-      width: 100%;
-      display: block;
-      border: 1px solid var(--rule);
-      border-radius: 4px;
-      background: var(--paper-warm);
-    }
-
-    .screenshot-primary figcaption,
-    .screenshot-secondary figcaption {
-      margin-top: 8px;
-      color: var(--ink-faint);
-      font-size: 0.7rem;
-      line-height: 1.55;
-    }
-
-    .screenshot-secondary {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 24px;
-      margin-top: 28px;
-    }
-
-    .screenshot-caption-title {
-      display: block;
-      color: var(--ink);
-      font-weight: 600;
-      margin-bottom: 2px;
-    }
-
-    .other-projects-intro {
-      max-width: 760px;
-      margin-bottom: 22px;
-      color: var(--ink-soft);
-      font-size: 0.88rem;
-      line-height: 1.7;
-    }
-
-    .other-projects-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 18px;
-    }
-
-    .small-project {
-      display: flex;
-      flex-direction: column;
-      min-height: 200px;
-      padding: 25px;
-      border: 1px solid var(--rule);
-      border-radius: 4px;
-      background: var(--white);
-    }
-
-    .small-project-type {
-      margin-bottom: 9px;
-      color: var(--ink-faint);
-      font-size: 0.62rem;
-      font-weight: 600;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-    }
-
-    .small-project h3 {
-      margin-bottom: 10px;
-      font-family: 'Playfair Display', serif;
-      font-size: 1.15rem;
-      font-weight: 600;
-    }
-
-    .small-project p {
-      flex: 1;
-      margin-bottom: 20px;
-      color: var(--ink-soft);
-      font-size: 0.83rem;
-      line-height: 1.65;
-    }
-
-    .small-project-links {
-      display: flex;
-      gap: 14px;
-    }
-
-    .small-project-links a {
-      color: var(--ink-soft);
-      font-size: 0.7rem;
-      font-weight: 600;
-      letter-spacing: 0.05em;
-      text-decoration: none;
-      text-transform: uppercase;
-    }
-
-    .small-project-links a:hover { color: var(--accent); }
-
-    .github-more {
-      margin-top: 24px;
-      font-size: 0.85rem;
-      color: var(--ink-soft);
-    }
-
-    .github-more a {
-      font-weight: 500;
-      text-decoration-color: var(--rule);
-      text-underline-offset: 3px;
-    }
-
-    .github-more a:hover { color: var(--accent); }
-
-    /* Contact */
-
-    .contact-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 90px;
-      align-items: start;
-    }
-
-    .contact-copy p {
-      max-width: 530px;
-      color: var(--ink-soft);
-      font-size: 0.95rem;
-      line-height: 1.75;
-    }
-
-    .contact-copy p + p { margin-top: 16px; }
-
-    .contact-links {
-      border-top: 1px solid var(--rule);
-    }
-
-    .contact-link {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 20px;
-      padding: 16px 0;
-      border-bottom: 1px solid var(--rule);
-      color: var(--ink-soft);
-      text-decoration: none;
-    }
-
-    .contact-link:hover { color: var(--accent); }
-
-    .contact-link-name {
-      font-size: 0.75rem;
-      font-weight: 600;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-    }
-
-    .contact-link-value {
-      color: var(--ink-faint);
-      font-size: 0.8rem;
-    }
-
-    footer {
-      display: flex;
-      justify-content: space-between;
-      max-width: var(--max-width);
-      margin: 0 auto;
-      padding: 26px 60px;
-      border-top: 1px solid var(--rule);
-      color: var(--ink-faint);
-      font-size: 0.7rem;
-    }
-
-    @media (max-width: 800px) {
-      nav { padding: 15px 24px; }
-      .nav-links { display: none; }
-
-      .hero {
-        grid-template-columns: 1fr;
-        gap: 38px;
-        padding: 78px 24px 64px;
-      }
-
-      .hero-photo {
-        width: 130px;
-        aspect-ratio: 1;
-        border-radius: 50%;
-        object-position: center 35%;
-      }
-
-      .hero-photo-wrap { order: -1; }
-
-      section { padding: 64px 24px; }
-
-      .launch-grid { grid-template-columns: 1fr; }
-
-      .launch-case { padding: 26px 20px; }
-
-      .about-grid,
-      .contact-grid {
-        grid-template-columns: 1fr;
-        gap: 36px;
-      }
-
-      .project-summary-grid { grid-template-columns: 1fr; }
-
-      .project-summary-item { padding: 18px 0; }
-
-      .project-summary-item + .project-summary-item {
-        padding-left: 0;
-        border-left: none;
-        border-top: 1px solid var(--rule);
-      }
-
-      .featured-project { padding: 26px 20px; }
-
-      .screenshot-secondary,
-      .other-projects-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .category-header { display: block; }
-
-      .category-note { margin-top: 5px; }
-
-      footer {
-        flex-direction: column;
-        gap: 4px;
-        padding: 22px 24px;
-      }
-    }
-  
+/*
+  VOICE   First person, warm, unhurried. Like being shown around by the person who works here.
+  IDEA    His desk, seen from above. Every object is a door: folders are the work, the notebook is him.
+  PICTURE A top-down illustrated desk with folders, a teacup, a lamp, a box of experiments, an envelope.
+  COLOUR  Oak and paper by day; a lamp-lit brown by night. Bottle green and red pencil as accents.
+  TYPE    EB Garamond to read, Courier Prime for typed labels, Caveat only for margin notes.
+*/
+:root{color-scheme:light;--bg:#efe8dc;--paper:#fbf8f1;--ink:#2a2620;--soft:#5a5248;--faint:#7a7064;--green:#2f4a3a;--red:#a83a26;--rule:#d8cdbb;--manila:#e7c98f;--manila2:#d9b77a;--wood:#c4945f}
+body.evening{color-scheme:dark;--bg:#1d1814;--paper:#2a231c;--ink:#efe5d4;--soft:#cdbfa9;--faint:#a99a84;--green:#8fb39b;--red:#e08a6e;--rule:#43382c;--manila:#6e5a38;--manila2:#5c4b2f;--wood:#5e4128}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 18px/1.6 "EB Garamond",Georgia,serif;overflow-x:clip;transition:background .6s,color .6s;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration-color:var(--red);text-underline-offset:3px}
+a:hover{color:var(--red)}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+.typed{font-family:"Courier Prime",monospace;font-size:14px;letter-spacing:.02em}
+.hand{font-family:Caveat,cursive;font-size:22px;line-height:1.15;color:var(--red)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(4vw,18px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
-<body>
-<nav>
-<a class="nav-name" href="#">Thomas Meerschwam</a>
-<ul class="nav-links">
-<li><a href="#launches">Launches</a></li>
-<li><a href="#about">About</a></li>
-<li><a href="#ai-work">AI Work</a></li>
-<li><a href="assets/ThomasMeerschwam.pdf" rel="noopener" target="_blank">Resume</a></li>
-<li><a href="#contact">Contact</a></li>
-</ul>
-</nav>
-<header class="hero">
-<div>
-<div class="hero-kicker">Product Marketing · Enterprise Software &amp; AI · NYC</div>
-<h1>
-      I help complex products
-      <em>find their market.</em>
-</h1>
-<p class="hero-summary">I've spent six-plus years working across product management and commercial operations at Braze, ASAPP, and Artsy. The work that has interested me most sits between the product and the market: understanding customer needs, identifying where a product can win, and explaining why a customer should care.</p>
-<p class="hero-ownership">At Braze, I built the market-selection criteria and analysis behind an RCS launch across 11 US and European markets, then worked with product marketing and customer-facing teams on positioning and launch readiness.</p>
-<p class="hero-background">I'm now moving into product marketing, bringing hands-on experience with enterprise launches and with building AI applications myself.</p>
-<div class="hero-links">
-<a class="btn btn-primary" href="#launches">Explore My Work</a>
-<a class="btn btn-secondary" href="assets/ThomasMeerschwam.pdf" rel="noopener" target="_blank">Resume</a>
-<a class="btn btn-secondary" href="https://linkedin.com/in/thomasmeerschwam" rel="noopener" target="_blank">LinkedIn</a>
-<a class="btn btn-secondary" href="mailto:thomasmeerschwam@gmail.com">Email</a>
-</div>
-</div>
-<div class="hero-photo-wrap">
-<img alt="Thomas Meerschwam" class="hero-photo" decoding="async" loading="eager" src="assets/headshot.jpg"/>
-</div>
+<body id="top">
+
+<style>
+.top{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--rule);transition:background .6s}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:52px}
+.top .me{font-weight:600;text-decoration:none;white-space:nowrap}
+.top nav{display:flex;gap:18px;overflow-x:auto;scrollbar-width:none}
+.top nav a{text-decoration:none;white-space:nowrap;padding:12px 0}
+@media(max-width:640px){.top .me span{display:none}.top .wrap{flex-wrap:wrap;gap:0 16px;padding-top:8px}.top nav{width:100%;gap:16px}.top nav a{padding:8px 0 10px}}
+</style>
+<header class="top">
+  <div class="wrap">
+    <a class="me" href="#desk">Thomas Meerschwam<span>, New York</span></a>
+    <nav class="typed" aria-label="Sections">
+      <a href="#work">Work</a><a href="#box">Experiments</a><a href="#notebook">About</a><a href="assets/ThomasMeerschwam.pdf" target="_blank" rel="noopener">Résumé</a><a href="#letter">Contact</a>
+    </nav>
+  </div>
 </header>
-<section id="launches">
-<div class="section-label">Launches</div>
-<h2 class="section-heading">
-    Bringing new channels to enterprise customers.
-  </h2>
-<p class="section-intro">
-    Both launches put a new messaging channel in front of large enterprises. In each,
-    the product question came with a market question: where to launch first, why a
-    customer should adopt it, and whether the economics worked.
-  </p>
-<div class="launch-grid">
-<article class="launch-case">
-<div class="project-meta">
-<span class="tag tag-accent">Braze</span>
-<span class="tag">Product Manager · SMS &amp; RCS</span>
-</div>
-<h3>Launching RCS across 11 US and European markets</h3>
-<div class="launch-stats">
-<div>
-<span class="launch-stat-num">11</span>
-<span class="launch-stat-label">US and European markets at launch</span>
-</div>
-<div>
-<span class="launch-stat-num">40</span>
-<span class="launch-stat-label">enterprise customers began deployments within 90 days</span>
-</div>
-</div>
-<div class="launch-block">
-<div class="launch-block-label">The market question</div>
-<p>
-          RCS readiness isn't uniform from country to country. Which markets should
-          go first, and what would each customer-facing team need to sell it?
-        </p>
-</div>
-<div class="launch-block">
-<div class="launch-block-label">What I did</div>
-<p>Developed market-selection criteria and analysis to recommend launch sequencing. Contributed to go-to-market planning and cross-functional readiness with marketing, sales, customer success, and external partners.</p>
-<p>
-          Worked with product marketing on positioning, messaging, sales enablement,
-          collateral, announcements, and conference materials.
-        </p>
-</div>
-<div class="launch-block">
-<div class="launch-block-label">Result</div>
-<p>
-          40 enterprise customers initiated RCS deployments within 90 days of launch.
-        </p>
-<p class="launch-note">The broader SMS/RCS portfolio grew ARR approximately 50% year over year. This was a portfolio-level result with multiple contributors, not a direct measure of the RCS launch.</p>
-</div>
-</article>
-<article class="launch-case">
-<div class="project-meta">
-<span class="tag tag-accent">ASAPP</span>
-<span class="tag">Product Manager · Enterprise AI</span>
-</div>
-<h3>Adding WhatsApp as an enterprise customer-service channel</h3>
-<div class="launch-stats">
-<div>
-<span class="launch-stat-num">2M+</span>
-<span class="launch-stat-label">end users reached in the first 30 days</span>
-</div>
-</div>
-<div class="launch-block">
-<div class="launch-block-label">The market question</div>
-<p>
-          Why would an enterprise add WhatsApp to its customer-service mix, and did
-          the channel economics justify building it?
-        </p>
-</div>
-<div class="launch-block">
-<div class="launch-block-label">What I did</div>
-<p>Developed the customer case for WhatsApp as an enterprise service channel. Worked with pricing and finance to understand the channel economics and inform the build decision.</p>
-<p>Navigated Meta platform requirements, integrations, and launch readiness to bring the new channel to enterprise customers.</p>
-</div>
-<div class="launch-block">
-<div class="launch-block-label">Result</div>
-<p>
-          More than 2 million end users reached within the first 30 days.
-        </p>
-</div>
-</article>
-</div>
+
+<style>
+.desk{position:relative;height:clamp(690px,60vw,780px);overflow:hidden;background:var(--wood);transition:background .6s}
+.desk svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.obj{cursor:pointer;outline:none}
+.obj .lift{transition:transform .35s cubic-bezier(.2,.8,.2,1);transform-box:fill-box;transform-origin:center}
+.obj:hover .lift,.obj:focus-visible .lift{transform:translateY(-6px)}
+.obj:focus-visible .lift{outline:none}
+.obj:focus-visible .ring{stroke:var(--red);stroke-width:3;stroke-dasharray:6 5}
+.tag{opacity:0;transition:opacity .25s;pointer-events:none}
+.obj:hover .tag,.obj:focus-visible .tag{opacity:1}
+.tag rect{fill:#fffdf6;stroke:#8c7a60}
+.tag text{font:700 15px "Courier Prime",monospace;fill:#2a2620}
+.steam path{fill:none;stroke:rgba(255,255,255,.55);stroke-width:5;stroke-linecap:round;animation:steam 4.5s ease-in-out infinite}
+.steam path:nth-child(2){animation-delay:1.4s}.steam path:nth-child(3){animation-delay:2.8s}
+@keyframes steam{0%{opacity:0;transform:translateY(8px)}40%{opacity:.9}100%{opacity:0;transform:translateY(-22px)}}
+#night{opacity:0;transition:opacity .8s;pointer-events:none}
+body.evening #night{opacity:1}
+.welcome{position:absolute;left:max(4vw,18px);top:50%;transform:translateY(-50%) rotate(-1.2deg);width:min(460px,40%);background:var(--paper);color:var(--ink);padding:25px 27px 22px;box-shadow:0 18px 30px -12px rgba(40,22,8,.5),0 2px 0 rgba(0,0,0,.05);transition:background .6s,color .6s}
+.welcome::before{content:"";position:absolute;top:-12px;left:42%;width:90px;height:26px;background:rgba(240,228,190,.75);transform:rotate(-3deg);box-shadow:0 1px 2px rgba(0,0,0,.1)}
+.welcome h1{font-weight:500;font-size:clamp(30px,3vw,40px);line-height:1.05;margin:0 0 14px}
+.welcome p{margin:0 0 10px;font-size:17px;line-height:1.43}
+.welcome .go{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:14px}
+.welcome .sig{margin:6px 0 0}
+.welcome .proof{border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);margin:13px 0 12px;padding:5px 0}
+.proof a{display:grid;grid-template-columns:56px minmax(0,1fr);gap:9px;align-items:center;text-decoration:none;padding:4px 0}
+.proof a+a{border-top:1px solid var(--rule)}
+.proof a b{font:500 28px/1 "EB Garamond",Georgia,serif;color:var(--green)}
+.proof a:hover b,.proof a:hover strong{color:var(--red)}
+.proof a span{font-size:14.5px;line-height:1.3;color:var(--soft)}
+.proof a strong{font-weight:600;color:var(--ink)}
+.welcome .desk-intro{font-size:16px;margin-bottom:5px}
+.welcome .go{font-size:16px;margin:8px 0 0}
+.postnote{position:absolute;z-index:5;max-width:260px;background:#fffdf6;color:#2a2620;border:1px solid #8c7a60;padding:10px 12px;font:400 16px/1.35 "EB Garamond",serif;box-shadow:0 8px 18px rgba(40,22,8,.35);display:none}
+.postnote.on{display:block}
+.lamp-hint{position:absolute;right:16px;bottom:12px;color:#fff8e8;text-shadow:0 1px 2px rgba(0,0,0,.5)}
+@media(max-width:820px){
+  .desk{height:auto;overflow:visible;background:var(--bg);display:flex;flex-direction:column}
+  .desk .welcome{order:-1}
+  .desk .scene{position:relative;height:min(104vw,480px);overflow:hidden;background:var(--wood)}
+  .desk .scene svg{height:100%}
+  html{scroll-padding-top:105px}
+  .welcome{position:relative;left:auto;top:auto;transform:rotate(-.6deg);width:auto;margin:22px 16px 18px;z-index:3}
+  .lamp-hint{bottom:auto;top:calc(100% - 34px)}
+}
+@media(min-width:821px){.desk .scene{position:absolute;inset:0}}
+</style>
+<main>
+<section class="desk" id="desk" aria-label="My desk">
+  <div class="scene">
+  <svg viewBox="0 0 1200 700" preserveAspectRatio="xMaxYMid slice" role="group" aria-label="Illustrated desk. Each object links to a part of the site.">
+    <defs>
+      <linearGradient id="woodg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#cf9f6a"/><stop offset="1" stop-color="#b9864f"/></linearGradient>
+      <filter id="sh" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="8" stdDeviation="9" flood-color="#3b2412" flood-opacity=".38"/></filter>
+      <filter id="sh2" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#3b2412" flood-opacity=".35"/></filter>
+      <radialGradient id="glow" cx="1085" cy="150" r="760" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffcf7a" stop-opacity=".35"/><stop offset=".35" stop-color="#2a1a0c" stop-opacity=".25"/><stop offset="1" stop-color="#0d0805" stop-opacity=".78"/></radialGradient>
+      <pattern id="canal" width="34" height="60" patternUnits="userSpaceOnUse"><path d="M2 60V22l7-14 8 14v38zM18 60V18l8-12 7 12v42z" fill="#c95a3c"/><rect x="5" y="30" width="5" height="7" fill="#f3e4c4"/><rect x="22" y="26" width="5" height="7" fill="#f3e4c4"/></pattern>
+    </defs>
+    <rect width="1200" height="700" fill="url(#woodg)"/>
+    <g stroke="#a8743f" stroke-opacity=".35" fill="none" stroke-width="2">
+      <path d="M0 60 C300 50 600 75 1200 58"/><path d="M0 150 C350 160 700 135 1200 152"/><path d="M0 250 C250 240 800 262 1200 244"/><path d="M0 355 C400 365 760 340 1200 360"/><path d="M0 460 C300 450 900 474 1200 455"/><path d="M0 570 C420 580 760 556 1200 574"/><path d="M0 660 C300 652 700 672 1200 658"/>
+    </g>
+
+    <!-- Folders: work -->
+    <a class="obj" href="#work" aria-label="Case files: selected work">
+      <g class="lift" filter="url(#sh)">
+        <g transform="translate(596 62)">
+          <path d="M210 22v-12q0-10 10-10h66q10 0 10 10v12" fill="#cfa96a"/><rect x="0" y="20" width="300" height="214" rx="4" fill="#d3ad6e" class="ring" stroke="none"/>
+          <text x="226" y="17" font-family="Courier Prime" font-size="13" font-weight="700" fill="#3a2a14">ARTSY</text>
+        </g>
+        <g transform="translate(612 88) rotate(2)">
+          <path d="M112 22v-12q0-10 10-10h66q10 0 10 10v12" fill="#dcb779"/><rect x="0" y="20" width="300" height="214" rx="4" fill="#e0bd80"/>
+          <text x="128" y="17" font-family="Courier Prime" font-size="13" font-weight="700" fill="#3a2a14">ASAPP</text>
+        </g>
+        <g transform="translate(624 116) rotate(-2.5)">
+          <path d="M18 22v-12q0-10 10-10h66q10 0 10 10v12" fill="#e7c68c"/><rect x="0" y="20" width="300" height="214" rx="4" fill="#edcf96" class="ring"/>
+          <text x="34" y="17" font-family="Courier Prime" font-size="13" font-weight="700" fill="#3a2a14">BRAZE</text>
+          <rect x="30" y="54" width="170" height="40" fill="#fbf8f1"/><text x="42" y="79" font-family="Courier Prime" font-size="15" font-weight="700" fill="#2a2620">SELECTED WORK</text>
+          <g transform="translate(210 160) rotate(-12)"><rect x="-58" y="-18" width="116" height="36" rx="3" fill="none" stroke="#a83a26" stroke-width="3" opacity=".8"/><text x="0" y="6" text-anchor="middle" font-family="Courier Prime" font-weight="700" font-size="15" fill="#a83a26" opacity=".85">FILED</text></g>
+        </g>
+      </g>
+      <g class="tag"><rect x="640" y="20" width="200" height="30" rx="3"/><text x="654" y="40">Case files → work</text></g>
+    </a>
+
+    <!-- Ticket stub -->
+    <g transform="translate(930 236) rotate(18)" filter="url(#sh2)" aria-hidden="true"><rect width="92" height="40" fill="#e9d9b8"/><path d="M70 0v40" stroke="#b49e78" stroke-dasharray="3 3"/><text x="8" y="17" font-family="Courier Prime" font-size="10" font-weight="700" fill="#7a2c1d">ADMIT ONE</text><text x="8" y="31" font-family="Courier Prime" font-size="9" fill="#5a4a30">ROW F · SEAT 9</text></g>
+
+    <!-- Lamp: evening toggle -->
+    <g class="obj" id="lamp" role="button" tabindex="0" aria-pressed="false" aria-label="Desk lamp: switch to evening">
+      <g class="lift">
+        <path d="M1172 18 L1120 92 L1090 150" stroke="#1f2f26" stroke-width="9" stroke-linecap="round" fill="none"/>
+        <circle cx="1172" cy="18" r="44" fill="#2f4a3a" filter="url(#sh)" class="ring"/>
+        <circle cx="1120" cy="92" r="8" fill="#1f2f26"/>
+        <circle cx="1085" cy="150" r="60" fill="#2f4a3a" filter="url(#sh)"/>
+        <circle cx="1085" cy="150" r="44" fill="#26392d"/>
+        <circle id="bulb" cx="1085" cy="150" r="16" fill="#e9dcc0"/>
+      </g>
+      <g class="tag"><rect x="930" y="58" width="104" height="30" rx="3"/><text x="944" y="78">Lights?</text></g>
+    </g>
+
+    <!-- Teacup -->
+    <g aria-hidden="true">
+      <circle cx="1070" cy="335" r="58" fill="#f3eee4" filter="url(#sh)"/><circle cx="1070" cy="335" r="46" fill="none" stroke="#d8cdb8" stroke-width="2"/>
+      <rect x="1104" y="326" width="34" height="16" rx="8" fill="#f8f5ee" stroke="#d8cdb8"/>
+      <circle cx="1070" cy="335" r="40" fill="#fbf9f4" stroke="#d8cdb8" stroke-width="2"/><circle cx="1070" cy="335" r="31" fill="#94602f"/><ellipse cx="1062" cy="327" rx="10" ry="5" fill="#b07a45" opacity=".6"/>
+      <g class="steam"><path d="M1056 300c-8-14 8-22 0-36"/><path d="M1072 298c-8-14 8-22 0-36"/><path d="M1088 300c-8-14 8-22 0-36"/></g>
+    </g>
+
+    <!-- Notebook: about -->
+    <a class="obj" href="#notebook" aria-label="Notebook: about me">
+      <g class="lift" filter="url(#sh)">
+        <g transform="translate(560 382) rotate(-5)">
+          <rect width="180" height="236" rx="8" fill="#2f4a3a" class="ring"/><rect x="0" y="0" width="16" height="236" rx="6" fill="#26392d"/>
+          <rect x="146" y="0" width="9" height="236" fill="#1b2a21"/>
+          <rect x="40" y="60" width="100" height="34" fill="#efe6d2"/><text x="90" y="82" text-anchor="middle" font-family="Courier Prime" font-size="14" font-weight="700" fill="#2a2620">NOTES</text>
+        </g>
+      </g>
+      <g class="tag"><rect x="560" y="634" width="164" height="30" rx="3"/><text x="574" y="654">Notebook → me</text></g>
+    </a>
+
+    <!-- Pencil -->
+    <g transform="translate(600 650) rotate(-7)" filter="url(#sh2)" aria-hidden="true"><rect width="170" height="12" fill="#e2b33c"/><rect x="170" width="14" height="12" fill="#c9a37a"/><path d="M184 0l18 6-18 6z" fill="#e9cfa8"/><path d="M196 4l6 2-6 2z" fill="#333"/><rect x="-14" width="14" height="12" fill="#d77f86"/><rect x="-2" width="6" height="12" fill="#b9b9b9"/></g>
+
+    <!-- Box: experiments -->
+    <a class="obj" href="#box" aria-label="Wooden box: experiments and side projects">
+      <g class="lift" filter="url(#sh)">
+        <rect x="780" y="400" width="222" height="168" rx="6" fill="#7a4f2c" class="ring"/>
+        <rect x="792" y="412" width="198" height="144" rx="3" fill="#8d5f37"/>
+        <path d="M800 440h182M800 470h182M800 500h182M800 530h182" stroke="#7a4f2c" stroke-width="2" opacity=".5"/>
+        <rect x="836" y="466" width="110" height="34" rx="2" fill="#c8b07a"/><text x="891" y="488" text-anchor="middle" font-family="Courier Prime" font-size="13" font-weight="700" fill="#3a2a14">EXPERIMENTS</text>
+      </g>
+      <g class="tag"><rect x="790" y="360" width="196" height="30" rx="3"/><text x="804" y="380">Box → experiments</text></g>
+    </a>
+
+    <!-- Postcard -->
+    <g class="obj" id="postcard" role="button" tabindex="0" aria-label="Postcard: read the back">
+      <g class="lift" filter="url(#sh2)">
+        <g transform="translate(812 596) rotate(-6)">
+          <rect width="176" height="112" fill="#fbf6ea" class="ring"/><rect x="8" y="8" width="160" height="96" fill="#9cc3d8"/><rect x="8" y="44" width="160" height="60" fill="url(#canal)"/><rect x="8" y="92" width="160" height="12" fill="#4d7d98"/>
+          <text x="16" y="28" font-family="Caveat" font-size="20" fill="#2a2620">Groeten uit NL</text>
+        </g>
+      </g>
+    </g>
+
+    <!-- Envelope: contact -->
+    <a class="obj" href="#letter" aria-label="Envelope: contact me">
+      <g class="lift" filter="url(#sh)">
+        <g transform="translate(1022 448) rotate(5)">
+          <rect width="168" height="112" fill="#f4ecdc" class="ring"/><path d="M0 0l84 60 84-60" fill="none" stroke="#d4c4a4" stroke-width="2"/>
+          <rect x="126" y="10" width="32" height="38" fill="#a83a26"/><rect x="130" y="14" width="24" height="30" fill="none" stroke="#f4ecdc" stroke-dasharray="2 2"/>
+          <text x="16" y="92" font-family="Caveat" font-size="20" fill="#2a2620">to: you</text>
+        </g>
+      </g>
+      <g class="tag"><rect x="996" y="596" width="176" height="30" rx="3"/><text x="1010" y="616">Envelope → write</text></g>
+    </a>
+
+    <rect id="night" width="1200" height="700" fill="url(#glow)"/>
+  </svg>
+  </div>
+
+  <div class="welcome">
+    <h1>Hello. I'm Thomas.</h1>
+    <p>I help products find their audience. I work on growth, product marketing and what makes people care enough to act.</p>
+    <p>Previously: product at Braze and ASAPP, sales operations and product at Artsy. Now I work on growth and positioning at TradingPal.</p>
+    <div class="proof" aria-label="A few results from my work">
+      <a href="#case-braze"><b>40</b><span><strong>Braze</strong> · enterprise customers began RCS deployments in 90 days</span></a>
+      <a href="#case-artsy"><b>2×</b><span><strong>Artsy</strong> · iOS buy-click conversion, month over month after launch</span></a>
+      <a href="#case-asapp"><b>2M+</b><span><strong>ASAPP</strong> · end users sent a WhatsApp message in 30 days</span></a>
+    </div>
+    <p class="desk-intro">This is my desk, more or less. Have a look around.</p>
+    <p class="go"><a href="#work">Selected work</a><a href="assets/ThomasMeerschwam.pdf" target="_blank" rel="noopener">Résumé</a><a href="mailto:thomasmeerschwam@gmail.com">Email</a><a href="#notebook">About</a></p>
+    <p class="sig hand">Thomas</p>
+  </div>
+  <div class="postnote" id="postnote" role="status"></div>
+  <span class="lamp-hint hand" aria-hidden="true">the lamp works</span>
 </section>
-<section id="about">
-<div class="section-label">About Me</div>
-<div class="about-grid">
-<div class="about-copy">
-<h2 class="section-heading">
-        Enterprise software has been the throughline.
-      </h2>
-<p>
-        I started in sales and revenue operations at Artsy, then moved into product
-        at ASAPP and Braze.
-      </p>
-<p>
-        At Artsy, I rebuilt revenue systems and worked closely with sales and other
-        customer-facing teams. It taught me how a product gets sold and supported,
-        not just how it gets built.
-      </p>
-<p>
-        At ASAPP and Braze, the work I cared most about was the part that touched the
-        market: which customers a product was for, why they would adopt it, and what
-        the teams selling it needed to know.
-      </p>
-</div>
-<div class="about-facts">
-<div class="about-fact">
-<span class="about-fact-label">Background</span>
-<span class="about-fact-value">Product · Revenue Operations · Enterprise Software</span>
-</div>
-<div class="about-fact">
-<span class="about-fact-label">Companies</span>
-<span class="about-fact-value">Braze · ASAPP · Artsy</span>
-</div>
-<div class="about-fact">
-<span class="about-fact-label">Focus</span>
-<span class="about-fact-value">Product marketing · Positioning · Launches · GTM</span>
-</div>
-<div class="about-fact">
-<span class="about-fact-label">Industry Depth</span>
-<span class="about-fact-value">Enterprise messaging · Customer engagement · AI</span>
-</div>
-<div class="about-fact">
-<span class="about-fact-label">Technical Fluency</span>
-<span class="about-fact-value">Python · SQL · APIs · LLM applications · evals</span>
-</div>
-<div class="about-fact">
-<span class="about-fact-label">Location</span>
-<span class="about-fact-value">New York City</span>
-</div>
-</div>
-</div>
-</section>
-<section id="ai-work">
-<div class="section-label">Hands-on AI Work</div>
-<h2 class="section-heading">
-    Understanding AI products from the inside.
-  </h2>
-<p class="section-intro">I build AI applications to understand what emerging technology can actually do, where it fails, and what a customer would need to trust it. These are engineering projects—not marketing campaigns—but they give me firsthand experience with product capabilities, limitations, and enterprise buyer questions.</p>
-<div class="project-category">
-<div class="category-header">
-<h3 class="category-title">Flagship Project</h3>
-<div class="category-note">LLM application · controls · evals · business case</div>
-</div>
-<article class="featured-project">
-<div class="project-meta">
-<span class="tag">Synthetic Case</span>
-<span class="tag">Ecommerce Support</span>
-</div>
-<h3>Support Agent | Delivered-Not-Received Workflow</h3>
-<p class="project-lede">
-        I built this so the LLM has one job: turn a messy customer message into
-        structured case data. The rest of the workflow is explicit.
-      </p>
-<p class="project-lede">
-        When a customer says a package was marked delivered but never arrived,
-        the system retrieves the evidence, applies policy, checks authority, and
-        either issues an idempotent refund or routes the case to a human.
-      </p>
-<div class="simulation-note">
-<strong>This is a synthetic case.</strong>
-        The retailer, data, policies, integrations, and economics are simulated.
-        The application is real and runnable. I used the case to build and test
-        controls, failure handling, evals, and rollout logic.
+
+<style>
+.sec{padding:clamp(56px,7vw,96px) 0;position:relative}
+.legacy-anchor{position:absolute;top:0;left:0;width:1px;height:1px;pointer-events:none}
+.sec-h{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:6px 20px;border-bottom:1px solid var(--rule);padding-bottom:12px;margin-bottom:34px}
+.sec-h h2{font-weight:500;font-size:clamp(34px,4vw,48px);line-height:1.05;margin:0}
+.sec-h p{margin:0;color:var(--faint)}
+.folder{position:relative;margin-top:44px}
+.folder>summary{list-style:none;cursor:pointer;position:relative;background:var(--manila);padding:24px 28px 22px;border-radius:0 6px 6px 6px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 24px;align-items:end;transition:background .6s,transform .3s}
+.folder>summary::-webkit-details-marker{display:none}
+.folder>summary::before{content:attr(data-tab);position:absolute;bottom:100%;left:0;background:var(--manila);padding:7px 18px 5px;border-radius:6px 6px 0 0;font:700 14px "Courier Prime",monospace;letter-spacing:.06em;transition:background .6s}
+.folder>summary:hover{transform:translateY(-2px)}
+.folder h3{margin:0;font-weight:500;font-size:clamp(24px,2.6vw,32px);line-height:1.1}
+.folder .meta{grid-column:1;margin:0;color:var(--soft)}
+.folder .toggle{grid-row:1/3;grid-column:2;align-self:center;white-space:nowrap}
+.folder .toggle::after{content:"Open file"}
+.folder[open] .toggle::after{content:"Close file"}
+.folder.wip>summary{background:var(--manila2)}
+.folder.wip>summary::before{background:var(--manila2)}
+.stamp{display:inline-block;border:2px solid var(--red);color:var(--red);padding:1px 8px;transform:rotate(-4deg);font:700 13px "Courier Prime",monospace;margin-left:10px;vertical-align:middle}
+.sheet{background:var(--paper);margin:0 14px;padding:30px 32px 26px;box-shadow:0 14px 24px -14px rgba(40,22,8,.4);display:grid;grid-template-columns:minmax(0,1fr) 220px;gap:0 36px;transition:background .6s}
+.sheet h4{margin:20px 0 4px;color:var(--green);font:700 14px "Courier Prime",monospace;letter-spacing:.04em}
+.sheet h4:first-child{margin-top:0}
+.sheet p{margin:0 0 10px;max-width:62ch}
+.sheet .metric-note{font-size:15px;color:var(--soft)}
+.figs{display:flex;flex-wrap:wrap;gap:12px 34px;margin:6px 0 10px}
+.figs b{display:block;font-weight:500;font-size:46px;line-height:1;color:var(--green)}
+.figs span{color:var(--soft);font-size:16px}
+.margin{border-left:1px dashed var(--rule);padding-left:18px}
+.margin .hand{margin:0 0 18px;transform:rotate(-1.5deg)}
+@media(max-width:760px){.sheet{grid-template-columns:1fr;padding:22px 20px;margin:0 6px}.margin{border-left:0;padding-left:0;margin-top:12px}.folder>summary{grid-template-columns:1fr}.folder .toggle{grid-row:auto;grid-column:1}}
+</style>
+<section class="sec" id="work" aria-labelledby="work-h">
+  <span id="launches" class="legacy-anchor" aria-hidden="true"></span>
+  <div class="wrap">
+    <div class="sec-h"><h2 id="work-h">Case files</h2><p>Four folders. The first one is open.</p></div>
+
+    <details class="folder" id="case-braze" open>
+      <summary data-tab="BRAZE">
+        <h3>Bringing RCS to eleven markets</h3>
+        <p class="meta">Product Manager, SMS &amp; RCS · 11 markets · 40 enterprise customers began deployments in 90 days</p>
+        <span class="toggle typed" aria-hidden="true"></span>
+      </summary>
+      <div class="sheet">
+        <div>
+          <h4>THE SITUATION</h4>
+          <p>RCS is the upgrade to SMS: a verified brand name, images, buttons, read receipts. The difficulty is that carriers and devices support it unevenly from country to country, so a launch couldn't simply go everywhere at once.</p>
+          <h4>HOW I THOUGHT ABOUT IT</h4>
+          <p>Two questions had to be answered together. Which markets were ready enough to go first? And what would sales, customer success and marketing need in each of those markets in order to sell it?</p>
+          <h4>WHAT I DID</h4>
+          <p>I prioritized markets using customer demand and carrier readiness, segmented enterprise launch accounts, and led product-side launch readiness with marketing, sales, customer success and external partners. I contributed to positioning, wrote public documentation and customer launch content, supported sales enablement, and pitched the channel directly to marketing leaders.</p>
+          <h4>WHAT HAPPENED</h4>
+          <div class="figs"><div><b>11</b><span>US and European markets</span></div><div><b>40</b><span>enterprise customers initiated deployments within 90 days</span></div></div>
+          <h4>PUBLIC WORK SAMPLE</h4>
+          <p><a href="https://www.braze.com/product/rcs-for-business" target="_blank" rel="noopener">Braze's RCS landing page</a>. I owned the technical and commercial product content, including customer benefits, business value, use cases, capabilities and onboarding, and worked with product marketing on the final page. The live page may have changed since my tenure.</p>
+        </div>
+        <div class="margin" aria-label="Margin notes">
+          <p class="hand">The wider SMS &amp; RCS portfolio grew ARR 50%+ year over year. Lots of people made that happen; it wasn’t a measure of this launch alone.</p>
+          <p class="hand">Launch order turned out to be a commercial question as much as a technical one.</p>
+        </div>
       </div>
-<div class="project-summary-grid">
-<div class="project-summary-item">
-<div class="project-summary-label">Problem</div>
-<p>
-            A missing-package claim can end in a refund. The system needs to make
-            a good decision without giving the model uncontrolled access to money
-            or customer state.
-          </p>
-</div>
-<div class="project-summary-item">
-<div class="project-summary-label">What I Built</div>
-<p>
-            Customer message → structured case → evidence lookup → policy checks
-            → authorization → refund or human review.
-          </p>
-</div>
-<div class="project-summary-item">
-<div class="project-summary-label">What I Tested</div>
-<p>
-            Workflow behavior, authorization, duplicate actions, failure recovery,
-            model extraction, tracing, and a staged rollout plan.
-          </p>
-</div>
-</div>
-<div class="business-case">
-<div class="business-case-title">Modeled Business Case</div>
-<div class="business-case-question">What would make this worth buying?</div>
-<p>
-          In the synthetic base case, the workflow covers 70% of eligible cases.
-          It frees roughly <strong>1,200 hours of support and review work each month</strong>
-          and produces about <strong>$46K in monthly net value</strong> in the model.
-          These are modeled results. With a real customer, I would validate the
-          assumptions before making the case.
-        </p>
-</div>
-<div class="project-thesis">
-        The model interprets the evidence. The system owns the process.
+    </details>
+
+    <details class="folder" id="case-asapp">
+      <summary data-tab="ASAPP">
+        <h3>WhatsApp as a customer-service channel</h3>
+        <p class="meta">Product Manager, Enterprise AI · 2M+ end users sent a message in 30 days</p>
+        <span class="toggle typed" aria-hidden="true"></span>
+      </summary>
+      <div class="sheet">
+        <div>
+          <h4>THE SITUATION</h4>
+          <p>ASAPP builds AI for enterprise customer service. The question was whether large companies would want WhatsApp as a service channel, and whether the economics of the channel justified building it.</p>
+          <h4>HOW I THOUGHT ABOUT IT</h4>
+          <p>A new channel has to make sense twice: for the person sending the message and for the company paying for the conversation.</p>
+          <h4>WHAT I DID</h4>
+          <p>I led the WhatsApp Business launch, shaping the initial scope, working through Meta's platform requirements and coordinating launch readiness with engineering and customer-facing teams. I wrote public product documentation and Sales and Customer Success playbooks, and partnered with Growth Marketing on launch positioning.</p>
+          <h4>WHAT HAPPENED</h4>
+          <div class="figs"><div><b>2M+</b><span>end users sent at least one message in the first 30 days</span></div></div>
+        </div>
+        <div class="margin"><p class="hand">Half of any launch is reading someone else's platform rules very carefully.</p></div>
       </div>
-<p class="project-thesis-explain">
-        The LLM can classify the case. Policy and authority live elsewhere.
-        Money moves only after the workflow passes those checks. That separation
-        is what makes an AI system something a risk-averse enterprise can say yes to.
-      </p>
-<div class="project-signals">
-<span class="signal">LLM extraction</span>
-<span class="signal">Policy rules</span>
-<span class="signal">Tool permissions</span>
-<span class="signal">Authorization</span>
-<span class="signal">Idempotency</span>
-<span class="signal">Human review</span>
-<span class="signal">Tracing</span>
-<span class="signal">Evals</span>
-<span class="signal">Rollout plan</span>
-<span class="signal">Economics</span>
-</div>
-<div class="project-actions">
-<a class="btn btn-primary" href="https://support-agent-demo-maxa.onrender.com" rel="noopener" target="_blank">
-          Try Demo
-        </a>
-<a class="btn btn-secondary" href="https://github.com/tommymeer/enterprise-ai-deployment-lab/tree/main/projects/support-agent" rel="noopener" target="_blank">
-          Project README
-        </a>
-<a class="btn btn-secondary" href="https://github.com/tommymeer/enterprise-ai-deployment-lab" rel="noopener" target="_blank">
-          View Code
-        </a>
-</div>
-<p class="demo-hosting-note">
-        Public demo uses scripted extraction and makes no provider calls.
-        Free hosting may take about 30–60 seconds to wake after inactivity.
-      </p>
-<figure class="screenshot-primary">
-<img alt="Support agent end-to-end workflow overview" decoding="async" loading="lazy" src="assets/demo-overview.png"/>
-<figcaption>
-          One run from evidence lookup through authorization and execution.
-        </figcaption>
-</figure>
-<div class="screenshot-secondary">
-<figure>
-<img alt="Support agent authorization trace" decoding="async" loading="lazy" src="assets/authorization-trace.png"/>
-<figcaption>
-<span class="screenshot-caption-title">A correct decision still may not be allowed.</span>
-            The system can conclude that a refund is appropriate and still refuse
-            to issue it if the amount is outside its authority.
-          </figcaption>
-</figure>
-<figure>
-<img alt="Support agent evaluation inspector" decoding="async" loading="lazy" src="assets/evaluation-inspector.png"/>
-<figcaption>
-<span class="screenshot-caption-title">I test how the system got to the answer.</span>
-            A run fails if actions happen in the wrong order, authority is exceeded,
-            a duplicate write occurs, or recovery breaks.
-          </figcaption>
-</figure>
-</div>
-</article>
-</div>
-<div class="project-category">
-<div class="category-header">
-<h3 class="category-title">Smaller AI Tools</h3>
-<div class="category-note">Live and publicly usable</div>
-</div>
-<p class="other-projects-intro">
-      Earlier tools, each built around a recurring operating problem.
-    </p>
-<div class="other-projects-grid">
-<article class="small-project">
-<div class="small-project-type">Live AI Tool</div>
-<h3>WBR Generator</h3>
-<p>
-          Turns operating metrics into a weekly review of what changed, what matters,
-          and what decisions need to be made.
-        </p>
-<div class="small-project-links">
-<a href="https://wbr-generator.streamlit.app/" rel="noopener" target="_blank">Live App</a>
-<a href="https://github.com/tommymeer/wbr-generator" rel="noopener" target="_blank">Source</a>
-</div>
-</article>
-<article class="small-project">
-<div class="small-project-type">Live AI Tool</div>
-<h3>Meeting Intelligence</h3>
-<p>
-          Pulls decisions, owners, blockers, and unresolved questions out of
-          meeting transcripts.
-        </p>
-<div class="small-project-links">
-<a href="https://meeting-intelligence.streamlit.app/" rel="noopener" target="_blank">Live App</a>
-<a href="https://github.com/tommymeer/meeting-intelligence" rel="noopener" target="_blank">Source</a>
-</div>
-</article>
-<article class="small-project">
-<div class="small-project-type">Live AI Tool</div>
-<h3>Initiative Intelligence</h3>
-<p>
-          Compares what a company says matters with what teams are actually
-          working on.
-        </p>
-<div class="small-project-links">
-<a href="https://initiative-intelligence.streamlit.app/" rel="noopener" target="_blank">Live App</a>
-<a href="https://github.com/tommymeer/initiative-intelligence" rel="noopener" target="_blank">Source</a>
-</div>
-</article>
-</div>
-<p class="github-more">
-      More projects and source code on
-      <a href="https://github.com/tommymeer" rel="noopener" target="_blank">GitHub →</a>
-</p>
-</div>
+    </details>
+
+    <details class="folder" id="case-artsy">
+      <summary data-tab="ARTSY">
+        <h3>Collectors, saved searches and two jobs</h3>
+        <p class="meta">Product Manager · Sales Operations Manager · 2× iOS buy-click conversion, month over month</p>
+        <span class="toggle typed" aria-hidden="true"></span>
+      </summary>
+      <div class="sheet">
+        <div>
+          <h4>AS PRODUCT MANAGER</h4>
+          <p>Collectors often know exactly what they want and have no idea when it will appear. I launched Saved Search and Alerts across iOS, Android and web, so collectors could save a search and hear when matching work appeared. I also ran A/B tests on search-ranking improvements and used customer research and marketplace analytics to understand what brings collectors back.</p>
+          <div class="figs"><div><b>2×</b><span>iOS buy-click conversion, month over month following launch</span></div></div>
+          <p class="metric-note">Buy clicks measure purchase intent, not completed transactions. The pre/post change alone does not establish causality.</p>
+          <h4>BEFORE THAT, IN SALES OPERATIONS</h4>
+          <p>I supported more than 65 people across the go-to-market teams, cut contract administration time in half and automated over 100 hours of quarterly work.</p>
+        </div>
+        <div class="margin"><p class="hand">Sales ops first, product second. I'd recommend the order.</p></div>
+      </div>
+    </details>
+
+    <details class="folder wip" id="case-tradingpal">
+      <summary data-tab="TRADINGPAL">
+        <h3>Positioning and acquisition, by hand <span class="stamp">IN PROGRESS</span></h3>
+        <p class="meta">Growth &amp; positioning · early-stage startup</p>
+        <span class="toggle typed" aria-hidden="true"></span>
+      </summary>
+      <div class="sheet">
+        <div>
+          <p>I work with the founder on audience strategy, positioning and short-form video: developing scripts, editing footage, publishing on YouTube and reviewing audience response. I'm using what we learn to shape the next creative experiments.</p>
+          <p>Selected positioning and writing samples are available for private hiring-team review, subject to client permission. <a href="mailto:thomasmeerschwam@gmail.com?subject=Selected%20marketing%20work%20samples">Request samples.</a></p>
+        </div>
+        <div class="margin"><p class="hand">Work in progress. No victory lap before the results.</p></div>
+      </div>
+    </details>
+  </div>
 </section>
-<section id="contact">
-<div class="contact-grid">
-<div class="contact-copy">
-<div class="section-label">Contact</div>
-<h2 class="section-heading">
-        Let's talk.
-      </h2>
-<p>I'm interested in product marketing and go-to-market roles at B2B software companies, especially in enterprise AI, communications, and customer engagement. I'd welcome conversations about positioning, customer insights, product launches, and technical storytelling.</p>
-</div>
-<div class="contact-links">
-<a class="contact-link" href="mailto:thomasmeerschwam@gmail.com">
-<span class="contact-link-name">Email</span>
-<span class="contact-link-value">thomasmeerschwam@gmail.com →</span>
-</a>
-<a class="contact-link" href="https://linkedin.com/in/thomasmeerschwam" rel="noopener" target="_blank">
-<span class="contact-link-name">LinkedIn</span>
-<span class="contact-link-value">/in/thomasmeerschwam →</span>
-</a>
-<a class="contact-link" href="assets/ThomasMeerschwam.pdf" rel="noopener" target="_blank">
-<span class="contact-link-name">Resume</span>
-<span class="contact-link-value">PDF →</span>
-</a>
-<a class="contact-link" href="https://github.com/tommymeer" rel="noopener" target="_blank">
-<span class="contact-link-name">GitHub</span>
-<span class="contact-link-value">tommymeer →</span>
-</a>
-<a class="contact-link" href="https://x.com/TMeerschwam" rel="noopener" target="_blank">
-<span class="contact-link-name">X</span>
-<span class="contact-link-value">@TMeerschwam →</span>
-</a>
-<a class="contact-link" href="https://thomasmeerschwam.substack.com" rel="noopener" target="_blank">
-<span class="contact-link-name">Substack</span>
-<span class="contact-link-value">thomasmeerschwam.substack.com →</span>
-</a>
-</div>
-</div>
+
+<style>
+.box-sec{background:color-mix(in srgb,var(--wood) 18%,var(--bg));transition:background .6s}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.card{position:relative;background:var(--paper);padding:26px 24px 20px;box-shadow:0 10px 20px -12px rgba(40,22,8,.45);background-image:linear-gradient(transparent 46px,rgba(168,58,38,.35) 46px,rgba(168,58,38,.35) 47px,transparent 47px),repeating-linear-gradient(transparent 0 27px,rgba(90,130,160,.18) 27px 28px);background-position:0 0,0 47px;transition:transform .3s,background-color .6s}
+.card:nth-child(odd){transform:rotate(-.8deg)}.card:nth-child(even){transform:rotate(.7deg)}
+.card:hover{transform:rotate(0) translateY(-4px)}
+.card h3{margin:0 0 18px;font-weight:600;font-size:22px;line-height:1.15}
+.card p{margin:0 0 10px;font-size:17px;line-height:28px}
+.card .links{display:flex;flex-wrap:wrap;gap:2px 16px;margin-top:8px}
+.card.lead{grid-column:1/-1;padding:30px 32px 24px}
+.card.lead::before{content:"";position:absolute;top:-11px;left:40px;width:96px;height:24px;background:rgba(240,228,190,.8);transform:rotate(-4deg)}
+.card.lead h3{font-size:clamp(26px,3vw,34px)}
+.card.lead .cols{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:0 36px}
+.card .small{font-size:15px;color:var(--faint);line-height:1.4}
+@media(max-width:900px){.cards{grid-template-columns:1fr}.card.lead .cols{grid-template-columns:1fr}}
+</style>
+<section class="sec box-sec" id="box" aria-labelledby="box-h">
+  <span id="ai-work" class="legacy-anchor" aria-hidden="true"></span>
+  <div class="wrap">
+    <div class="sec-h"><h2 id="box-h">The box of experiments</h2><p>Things I build to understand what new technology can do, and where it breaks.</p></div>
+    <div class="cards">
+      <article class="card lead">
+        <h3>A support agent that can't approve its own refunds</h3>
+        <div class="cols">
+          <div>
+            <p>A customer says the package was marked delivered and never arrived. The model's only job is to turn that message into structured case data. The rest is explicit: the system retrieves the evidence, applies policy, checks its own authority, and then either issues a refund exactly once or sends the case to a person.</p>
+            <p>The model interprets the evidence. The system owns the process. That separation is what lets a careful company say yes.</p>
+          </div>
+          <div>
+            <p class="small">Synthetic case: the retailer, data and economics are simulated; the application, controls, evals and rollout plan are real. In the modelled base case it covers 70% of eligible cases and frees about 1,200 hours of support work a month.</p>
+            <p class="links typed"><a href="https://support-agent-demo-maxa.onrender.com" target="_blank" rel="noopener">Try the demo</a><a href="https://github.com/tommymeer/enterprise-ai-deployment-lab/tree/main/projects/support-agent" target="_blank" rel="noopener">README</a><a href="https://github.com/tommymeer/enterprise-ai-deployment-lab" target="_blank" rel="noopener">Code</a></p>
+            <p class="small">The public demo uses scripted extraction and makes no model calls. Allow 30 to 60 seconds for free hosting to wake up.</p>
+          </div>
+        </div>
+      </article>
+      <article class="card"><h3>WBR Generator</h3><p>Turns operating metrics into a weekly review: what changed, what matters, what needs a decision.</p><p class="links typed"><a href="https://wbr-generator.streamlit.app/" target="_blank" rel="noopener">Open</a><a href="https://github.com/tommymeer/wbr-generator" target="_blank" rel="noopener">Source</a></p></article>
+      <article class="card"><h3>Meeting Intelligence</h3><p>Finds the decisions, owners, blockers and loose ends in a meeting transcript.</p><p class="links typed"><a href="https://meeting-intelligence.streamlit.app/" target="_blank" rel="noopener">Open</a><a href="https://github.com/tommymeer/meeting-intelligence" target="_blank" rel="noopener">Source</a></p></article>
+      <article class="card"><h3>Initiative Intelligence</h3><p>Compares what a company says matters with what its teams are actually working on.</p><p class="links typed"><a href="https://initiative-intelligence.streamlit.app/" target="_blank" rel="noopener">Open</a><a href="https://github.com/tommymeer/initiative-intelligence" target="_blank" rel="noopener">Source</a></p></article>
+    </div>
+    <p style="margin-top:28px">Our critic, who is also me, recommends the <a href="https://wbr-generator.streamlit.app/" target="_blank" rel="noopener">WBR Generator</a> for shortening a meeting. High praise.</p>
+    <p style="margin-top:18px">The rest of the box is on <a href="https://github.com/tommymeer" target="_blank" rel="noopener">GitHub</a>.</p>
+  </div>
 </section>
-<footer>
-<span>Thomas Meerschwam · New York City</span>
-<span>Product Marketing · Enterprise &amp; AI</span>
-</footer>
+
+<style>
+.nb{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:48px;align-items:start}
+.page{position:relative;background:var(--paper);padding:40px 40px 34px 76px;box-shadow:0 14px 26px -14px rgba(40,22,8,.45);background-image:repeating-linear-gradient(transparent 0 31px,rgba(90,130,160,.2) 31px 32px);background-position:0 18px;line-height:32px;transition:background-color .6s}
+.page::before{content:"";position:absolute;top:0;bottom:0;left:56px;width:1px;background:rgba(168,58,38,.45)}
+.page p{margin:0 0 32px;max-width:62ch}
+.page .first{font-style:italic;color:var(--soft)}
+.page .mnote{position:absolute;right:-30px;transform:rotate(3deg);max-width:190px}
+.shelf{border-bottom:10px solid color-mix(in srgb,var(--wood) 80%,#000);display:flex;align-items:flex-end;gap:5px;padding:0 6px;height:220px}
+.spine{flex:1;border:0;padding:0;cursor:pointer;color:#fbf6ea;font:600 15px "EB Garamond",serif;writing-mode:vertical-rl;transform:rotate(180deg);display:flex;align-items:center;justify-content:center;transition:translate .25s;border-radius:2px 2px 0 0;box-shadow:inset -3px 0 0 rgba(0,0,0,.12)}
+.spine:hover,.spine[aria-pressed=true]{translate:0 -12px}
+.shelf-note{min-height:84px;margin-top:14px;color:var(--soft);font-size:17px}
+.shelf-note .hand{display:block}
+@media(max-width:900px){.nb{grid-template-columns:1fr}.page{padding:28px 22px 22px 46px}.page::before{left:32px}.page .mnote{position:static;transform:rotate(-1deg);margin:-16px 0 24px}}
+</style>
+<section class="sec" id="notebook" aria-labelledby="nb-h">
+  <span id="about" class="legacy-anchor" aria-hidden="true"></span>
+  <div class="wrap">
+    <div class="sec-h"><h2 id="nb-h">From the notebook</h2><p>A page about me, which is a strange thing to write.</p></div>
+    <div class="nb">
+      <div class="page">
+        <p>I'm Dutch-American and I live in New York. I studied economics at the University of Chicago, with a minor in art history, and my first job was at Sotheby's, researching and cataloguing contemporary art.</p>
+        <p>Artsy brought me into technology. I started in sales operations, moved into product, and then spent several years as a product manager in enterprise AI at ASAPP and in messaging at Braze.</p>
+        <p>Along the way I noticed that the part of the job I cared about most was the moment a product meets the people it's for. Who is it for? Why should they care? What do you say, and where, and how do you know it worked?</p>
+        <p class="hand mnote" aria-hidden="true">the four questions, more or less</p>
+        <p>That is the work I want to own: growth, positioning, launches and acquisition. I like working on the message and the measurement, not just one or the other.</p>
+        <p>Outside work I think about art, films, philosophy, why people behave the way they do, and how to get good people around the same table. Starting in an auction house and ending up in enterprise messaging APIs was not a ten-year master plan.</p>
+      </div>
+      <aside aria-labelledby="shelf-h">
+        <h3 id="shelf-h" class="typed" style="margin:0 0 12px;font-weight:700">ON THE SHELF</h3>
+        <div class="shelf" role="group" aria-label="Interests, as book spines">
+          <button class="spine" style="background:#7a3b2e;height:88%" data-n="Art history. I minored in it, then made it my first job.">Art history</button>
+          <button class="spine" style="background:#2f4a3a;height:76%" data-n="Film and storytelling. Usually the second thing I'll bring up at dinner.">Film</button>
+          <button class="spine" style="background:#38485f;height:94%" data-n="Philosophy and spirituality. Read slowly, on purpose.">Philosophy</button>
+          <button class="spine" style="background:#8a6a2e;height:70%" data-n="Human behaviour and psychology. Useful in marketing, and in life.">Psychology</button>
+          <button class="spine" style="background:#5b3d55;height:82%" data-n="Hospitality: getting people into a room and making them glad they came.">Hospitality</button>
+          <button class="spine" style="background:#a0522d;height:72%" data-n="Languages and European culture. Comes with being Dutch-American.">Languages</button>
+          <button class="spine" style="background:#3e3e3a;height:86%" data-n="Technology and AI. See the box of experiments.">AI</button>
+        </div>
+        <p class="shelf-note" id="shelf-note" aria-live="polite"><span class="hand">pull a book out</span></p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<style>
+.envelope{position:relative;max-width:820px;margin:0 auto;background:var(--paper);padding:44px 48px 40px;box-shadow:0 16px 30px -14px rgba(40,22,8,.5);border:10px solid transparent;border-image:repeating-linear-gradient(45deg,#a83a26 0 14px,var(--paper) 14px 24px,#38485f 24px 38px,var(--paper) 38px 48px) 10;transition:background .6s}
+.envelope .stampbox{position:absolute;top:26px;right:30px;width:78px;height:92px;background:#a83a26;color:#fbf6ea;display:grid;place-items:center;text-align:center;font:700 13px/1.2 "Courier Prime",monospace;outline:3px dashed var(--paper);outline-offset:-6px;transform:rotate(4deg)}
+.envelope h2{margin:0 0 6px;font-weight:500;font-size:clamp(32px,4vw,44px);padding-right:92px}
+.envelope>p{max-width:52ch;color:var(--soft);margin:0 0 26px}
+.addr{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule)}
+.addr li{border-bottom:1px solid var(--rule)}
+.addr a{display:grid;grid-template-columns:130px minmax(0,1fr);gap:12px;padding:13px 0;text-decoration:none}
+.addr a span:last-child{overflow-wrap:anywhere}
+.addr a:hover span:last-child{text-decoration:underline}
+@media(max-width:600px){.envelope{padding:30px 20px 26px}.envelope .stampbox{width:50px;height:60px;font-size:11px;top:14px;right:14px}.envelope h2{padding-right:54px}.envelope>p{padding-top:12px}.addr a{grid-template-columns:1fr;gap:0}}
+footer{padding:40px 0 48px;text-align:center;color:var(--faint);font-size:16px}
+</style>
+<section class="sec" id="letter" aria-labelledby="letter-h">
+  <span id="contact" class="legacy-anchor" aria-hidden="true"></span>
+  <div class="wrap">
+    <div class="envelope">
+      <div class="stampbox" aria-hidden="true">NYC<br>NL</div>
+      <h2 id="letter-h">Write to me</h2>
+      <p>I'm interested in growth marketing, demand generation and product marketing roles, and I'm always glad to talk about positioning, launches or a good film. Email is best.</p>
+      <ul class="addr">
+        <li><a href="mailto:thomasmeerschwam@gmail.com"><span class="typed">EMAIL</span><span>thomasmeerschwam@gmail.com</span></a></li>
+        <li><a href="https://linkedin.com/in/thomasmeerschwam" target="_blank" rel="noopener"><span class="typed">LINKEDIN</span><span>/in/thomasmeerschwam</span></a></li>
+        <li><a href="assets/ThomasMeerschwam.pdf" target="_blank" rel="noopener"><span class="typed">RÉSUMÉ</span><span>One page, PDF</span></a></li>
+        <li><a href="https://github.com/tommymeer" target="_blank" rel="noopener"><span class="typed">GITHUB</span><span>tommymeer</span></a></li>
+        <li><a href="https://x.com/TMeerschwam" target="_blank" rel="noopener"><span class="typed">X</span><span>@TMeerschwam</span></a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+</main>
+<footer><p>Desk tidied for visitors. It doesn't usually look like this.</p></footer>
+
+<script>
+{
+  const body=document.body, lamp=document.getElementById('lamp');
+  const setEvening=on=>{
+    body.classList.toggle('evening',on);
+    lamp.setAttribute('aria-pressed',on);
+    lamp.setAttribute('aria-label',on?'Desk lamp: switch back to daytime':'Desk lamp: switch to evening');
+    document.getElementById('bulb').setAttribute('fill',on?'#ffd98a':'#e9dcc0');
+    try{localStorage.setItem('tm-evening',on?'1':'0')}catch(e){}
+  };
+  try{ if(localStorage.getItem('tm-evening')==='1') setEvening(true) }catch(e){}
+  const press=(el,fn)=>{el.addEventListener('click',fn);el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();fn(e)}})};
+  press(lamp,()=>setEvening(!body.classList.contains('evening')));
+
+  const pc=document.getElementById('postcard'), note=document.getElementById('postnote'), desk=document.getElementById('desk');
+  const notes=['On the back: "Weather grey, bikes everywhere, the coffee is better than you\'d think."','The other half of Dutch-American.','Groeten uit Nederland means greetings from the Netherlands. You\'re welcome.'];
+  let ni=0;
+  press(pc,()=>{
+    const r=pc.getBoundingClientRect(), d=desk.getBoundingClientRect();
+    note.textContent=notes[ni++%notes.length];
+    note.classList.add('on');
+    const left=Math.min(Math.max(8,r.left-d.left-40),d.width-270);
+    note.style.left=left+'px';
+    note.style.top=Math.max(8,r.top-d.top-90)+'px';
+    clearTimeout(note._t); note._t=setTimeout(()=>note.classList.remove('on'),5200);
+  });
+
+  const openLinkedCase=()=>{
+    const anchor=location.hash.slice(1);
+    const target=document.getElementById(anchor);
+    if(target && target.matches('details.folder')) target.open=true;
+  };
+  document.querySelectorAll('.proof a').forEach(a=>a.addEventListener('click',()=>{
+    const target=document.getElementById(a.hash.slice(1));
+    if(target) target.open=true;
+  }));
+  window.addEventListener('hashchange',openLinkedCase);
+  openLinkedCase();
+
+  const out=document.getElementById('shelf-note');
+  document.querySelectorAll('.spine').forEach(b=>{
+    b.setAttribute('aria-pressed','false');
+    b.addEventListener('click',()=>{
+      document.querySelectorAll('.spine').forEach(x=>x.setAttribute('aria-pressed','false'));
+      b.setAttribute('aria-pressed','true');
+      out.textContent=b.dataset.n;
+    });
+  });
+}
+</script>
 </body>
 </html>
