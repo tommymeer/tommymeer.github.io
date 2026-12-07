@@ -64,7 +64,7 @@ a:hover{color:var(--red)}
 </header>
 
 <style>
-.desk{position:relative;height:clamp(690px,60vw,780px);overflow:hidden;background:var(--wood);transition:background .6s}
+.desk{position:relative;height:clamp(600px,52vw,780px);overflow:hidden;background:var(--wood);transition:background .6s}
 .desk svg{position:absolute;inset:0;width:100%;height:100%;display:block}
 .obj{cursor:pointer;outline:none}
 .obj .lift{transition:transform .35s cubic-bezier(.2,.8,.2,1);transform-box:fill-box;transform-origin:center}
@@ -98,16 +98,16 @@ body.evening #night{opacity:1}
 .postnote{position:absolute;z-index:5;max-width:260px;background:#fffdf6;color:#2a2620;border:1px solid #8c7a60;padding:10px 12px;font:400 16px/1.35 "EB Garamond",serif;box-shadow:0 8px 18px rgba(40,22,8,.35);display:none}
 .postnote.on{display:block}
 .lamp-hint{position:absolute;right:16px;bottom:12px;color:#fff8e8;text-shadow:0 1px 2px rgba(0,0,0,.5)}
-@media(max-width:820px){
+@media(max-width:1000px){
   .desk{height:auto;overflow:visible;background:var(--bg);display:flex;flex-direction:column}
   .desk .welcome{order:-1}
   .desk .scene{position:relative;height:min(104vw,480px);overflow:hidden;background:var(--wood)}
   .desk .scene svg{height:100%}
   html{scroll-padding-top:105px}
-  .welcome{position:relative;left:auto;top:auto;transform:rotate(-.6deg);width:auto;margin:22px 16px 18px;z-index:3}
+  .welcome{position:relative;left:auto;top:auto;transform:rotate(-.6deg);width:calc(100% - 32px);max-width:620px;margin:22px auto 18px;z-index:3}
   .lamp-hint{bottom:auto;top:calc(100% - 34px)}
 }
-@media(min-width:821px){.desk .scene{position:absolute;inset:0}}
+@media(min-width:1001px){.desk .scene{position:absolute;inset:0}}
 </style>
 <main>
 <section class="desk" id="desk" aria-label="My desk">
@@ -224,11 +224,11 @@ body.evening #night{opacity:1}
 
   <div class="welcome">
     <h1>Hello. I'm Thomas.</h1>
-    <p>I help products find their audience. I work on growth, product marketing and what makes people care enough to act.</p>
-    <p>Previously: product at Braze and ASAPP, sales operations and product at Artsy. Now I work on growth and positioning at TradingPal.</p>
+    <p>I'm interested in what makes people care enough about a product to act. My focus is growth and product marketing.</p>
+    <p>Previously: product at Braze and ASAPP, sales operations and product at Artsy. Lately, I've been working with an early-stage startup on positioning, creative content and acquisition experiments.</p>
     <div class="proof" aria-label="A few results from my work">
       <a href="#case-braze"><b>40</b><span><strong>Braze</strong> · enterprise customers began RCS deployments in 90 days</span></a>
-      <a href="#case-artsy"><b>2×</b><span><strong>Artsy</strong> · iOS buy-click conversion, month over month after launch</span></a>
+      <a href="#case-artsy"><b>2×</b><span><strong>Artsy</strong> · iOS buy-click conversion, month over month following launch</span></a>
       <a href="#case-asapp"><b>2M+</b><span><strong>ASAPP</strong> · end users sent a WhatsApp message in 30 days</span></a>
     </div>
     <p class="desk-intro">This is my desk, more or less. Have a look around.</p>
@@ -350,7 +350,7 @@ body.evening #night{opacity:1}
       <div class="sheet">
         <div>
           <p>I work with the founder on audience strategy, positioning and short-form video: developing scripts, editing footage, publishing on YouTube and reviewing audience response. I'm using what we learn to shape the next creative experiments.</p>
-          <p>Selected positioning and writing samples are available for private hiring-team review, subject to client permission. <a href="mailto:thomasmeerschwam@gmail.com?subject=Selected%20marketing%20work%20samples">Request samples.</a></p>
+          <p>Selected positioning and writing samples are available for private hiring-team review, subject to the founder's permission. <a href="mailto:thomasmeerschwam@gmail.com?subject=Selected%20marketing%20work%20samples">Request samples.</a></p>
         </div>
         <div class="margin"><p class="hand">Work in progress. No victory lap before the results.</p></div>
       </div>
@@ -380,7 +380,7 @@ body.evening #night{opacity:1}
     <div class="sec-h"><h2 id="box-h">The box of experiments</h2><p>Things I build to understand what new technology can do, and where it breaks.</p></div>
     <div class="cards">
       <article class="card lead">
-        <h3>A support agent that can't approve its own refunds</h3>
+        <h3>A support agent with a spending limit</h3>
         <div class="cols">
           <div>
             <p>A customer says the package was marked delivered and never arrived. The model's only job is to turn that message into structured case data. The rest is explicit: the system retrieves the evidence, applies policy, checks its own authority, and then either issues a refund exactly once or sends the case to a person.</p>
@@ -397,7 +397,6 @@ body.evening #night{opacity:1}
       <article class="card"><h3>Meeting Intelligence</h3><p>Finds the decisions, owners, blockers and loose ends in a meeting transcript.</p><p class="links typed"><a href="https://meeting-intelligence.streamlit.app/" target="_blank" rel="noopener">Open</a><a href="https://github.com/tommymeer/meeting-intelligence" target="_blank" rel="noopener">Source</a></p></article>
       <article class="card"><h3>Initiative Intelligence</h3><p>Compares what a company says matters with what its teams are actually working on.</p><p class="links typed"><a href="https://initiative-intelligence.streamlit.app/" target="_blank" rel="noopener">Open</a><a href="https://github.com/tommymeer/initiative-intelligence" target="_blank" rel="noopener">Source</a></p></article>
     </div>
-    <p style="margin-top:28px">Our critic, who is also me, recommends the <a href="https://wbr-generator.streamlit.app/" target="_blank" rel="noopener">WBR Generator</a> for shortening a meeting. High praise.</p>
     <p style="margin-top:18px">The rest of the box is on <a href="https://github.com/tommymeer" target="_blank" rel="noopener">GitHub</a>.</p>
   </div>
 </section>
